@@ -61,3 +61,8 @@
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shipstar2001&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
+
+
+---
+<p align="center"><img src="orangutan.jpg" alt="IKEA DJUNGELSKOG orangutan plush" width="180"></p>
+<p align="center"><i>🧡 My favorite plush — IKEA DJUNGELSKOG orangutan</i></p>
